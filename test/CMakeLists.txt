@@ -1,0 +1,3 @@
+add_executable(test_my_forward_list test.cpp test_task.cpp)
+target_link_libraries(test_my_forward_list PRIVATE list gtest_main task)
+add_test(NAME My_Forward_List_Tests COMMAND test_my_forward_list)
